@@ -1,0 +1,238 @@
+<resources>
+    <string name="app_name">AndroidRobot</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="accessibility_service_desc">此服务用于录制和回放手势，以实现自动化操作。请放心开启，只会在用户授权的情况下行动。</string>
+    <string name="accessibility_service_summary">提供手势记录与模拟功能</string>
+
+    <!-- 无障碍服务状态 -->
+    <string name="service_title">无障碍服务</string>
+    <string name="service_state_off">无障碍服务未开启</string>
+    <string name="service_state_on">无障碍服务已开启</string>
+    <string name="service_open">去开启</string>
+    <string name="service_settings">设置</string>
+    <string name="screen_info">屏幕：%1$d × %2$d</string>
+    <string name="screen_unknown">屏幕：未知</string>
+
+    <!-- 页签 -->
+    <string name="tab_script">脚本</string>
+    <string name="tab_steps">录制步骤</string>
+    <string name="tab_timer">定时</string>
+
+    <!-- 脚本编辑 -->
+    <string name="script_hint">脚本内容（类 Java 语法）</string>
+    <string name="action_format">格式化</string>
+    <string name="action_clear_script">清空脚本</string>
+    <string name="action_generate">生成脚本</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_clear_steps">清空步骤</string>
+    <string name="steps_empty">还没有录制步骤\n点击下方“开始录制”，切换到目标应用操作即可记录点击\n滑动、循环和条件逻辑可通过脚本添加</string>
+    <string name="step_count">%1$d 步</string>
+
+    <!-- 脚本独立界面与导入导出 -->
+    <string name="script_editor_title">脚本编辑</string>
+    <string name="script_ready">当前脚本</string>
+    <string name="action_edit_script">编辑脚本</string>
+    <string name="action_import">导入</string>
+    <string name="action_export">导出</string>
+    <string name="action_clear">清空</string>
+    <string name="script_summary">共 %1$d 行\n%2$s</string>
+    <string name="script_recording_summary">录制中：已记录 %1$d 步\n%2$s</string>
+    <string name="script_empty_summary">还没有脚本内容\n点击“编辑脚本”编写，或导入已有脚本文件</string>
+    <string name="export_file_name">robot_script.art</string>
+    <string name="import_done">已导入脚本</string>
+    <string name="import_failed">导入失败</string>
+    <string name="tip_import_failed">导入失败：%1$s</string>
+    <string name="tip_import_too_large">文件过大，最多支持 1MB</string>
+    <string name="export_done">已导出脚本</string>
+    <string name="export_failed">导出失败</string>
+    <string name="tip_export_failed">导出失败：%1$s</string>
+
+    <!-- 快捷插入 -->
+    <string name="chip_click">点击</string>
+    <string name="chip_slide">滑动</string>
+    <string name="chip_wait">等待</string>
+    <string name="chip_app">打开应用</string>
+    <string name="chip_back">返回</string>
+    <string name="chip_home">桌面</string>
+    <string name="chip_recents">最近</string>
+    <string name="chip_for">循环</string>
+    <string name="chip_if">条件</string>
+
+    <!-- 录制与运行 -->
+    <string name="record_start">开始录制</string>
+    <string name="record_stop">停止录制</string>
+    <string name="run_start">运行脚本</string>
+    <string name="run_stop">停止运行</string>
+    <string name="state_ready">就绪</string>
+    <string name="state_started">开始执行…</string>
+    <string name="state_running">执行中：%1$s</string>
+    <string name="state_finished">已完成</string>
+    <string name="state_stopped">已停止</string>
+    <string name="state_error">出错：%1$s</string>
+
+    <!-- 提示 -->
+    <string name="tip_need_service">请先在系统设置中开启无障碍服务</string>
+    <string name="tip_need_service_open">请在列表中找到“AndroidRobot”并开启服务</string>
+    <string name="tip_accessibility_rebind">无障碍配置未生效，请在设置中关闭本服务后重新开启</string>
+    <string name="tip_script_empty">脚本为空，请先编写或生成脚本</string>
+    <string name="tip_script_error">脚本有误：%1$s</string>
+    <string name="tip_recording_running">正在录制，请先停止录制</string>
+    <string name="tip_running">正在运行脚本，请先停止</string>
+    <string name="tip_no_steps">还没有录制步骤</string>
+    <string name="tip_open_settings_failed">无法打开无障碍设置：%1$s</string>
+    <string name="record_started">已开始录制，切换到目标应用操作即可记录点击</string>
+    <string name="record_stopped">录制已停止</string>
+    <string name="format_done">已格式化脚本</string>
+    <string name="generated">已根据录制步骤生成脚本</string>
+
+    <!-- 悬浮窗录制 -->
+    <string name="overlay_switch">悬浮窗</string>
+    <string name="overlay_title">悬浮录制</string>
+    <string name="overlay_close">×</string>
+    <string name="overlay_collapse">–</string>
+    <string name="overlay_record_start">开始录制</string>
+    <string name="overlay_record_stop">停止录制</string>
+    <string name="overlay_run_start">运行</string>
+    <string name="overlay_run_stop">停止</string>
+    <string name="overlay_undo">撤销</string>
+    <string name="overlay_functions">功能</string>
+    <string name="overlay_click">点击</string>
+    <string name="overlay_slide">滑动</string>
+    <string name="overlay_wait">等待</string>
+    <string name="overlay_pick_click_hint">拖动框选点击范围，抬起完成</string>
+    <string name="overlay_pick_slide_hint">滑动一次，确定滑动的起终点范围</string>
+    <string name="overlay_pick_cancel">取消</string>
+    <string name="overlay_pick_slide_info">起点与终点各 ±%1$d 像素内随机</string>
+    <string name="overlay_pick_added">已添加：%1$s</string>
+    <string name="overlay_add_need_recording">请先开始录制，再添加指令</string>
+    <string name="overlay_wait_title">等待时间（毫秒）</string>
+    <string name="overlay_wait_hint">例如 1000</string>
+    <string name="overlay_wait_confirm">添加</string>
+    <string name="overlay_wait_invalid">请输入大于 0 的毫秒数</string>
+    <string name="overlay_back">返回</string>
+    <string name="overlay_home">主页</string>
+    <string name="overlay_recents">最近</string>
+    <string name="overlay_status_idle">点“开始录制”后操作其他应用</string>
+    <string name="overlay_status_recording">录制中：全屏接管，任意位置点击与滑动都会记录并代理执行（略延迟），双指手势除外</string>
+    <string name="overlay_status_running">运行中：%1$s</string>
+    <string name="overlay_status_injecting">注入操作中…请勿触碰屏幕</string>
+    <string name="tip_overlay_permission">请允许“显示在其他应用上层”权限</string>
+    <string name="tip_overlay_failed">悬浮窗显示失败</string>
+    <string name="overlay_undo_empty">没有可撤销的步骤</string>
+
+    <!-- 定时任务与解锁脚本 -->
+    <string name="unlock_script_title">解锁脚本</string>
+    <string name="unlock_empty_summary">还没有解锁脚本\n点击“录制解锁脚本”，在锁屏界面操作一遍即可自动生成；也可点“编辑”手写</string>
+    <string name="unlock_record_start">录制解锁脚本</string>
+    <string name="unlock_record_stop">停止录制</string>
+    <string name="unlock_record_started">开始录制解锁脚本，请在锁屏界面完成解锁操作</string>
+    <string name="unlock_edit">编辑</string>
+    <string name="unlock_clear">清空</string>
+    <string name="unlock_generated">已根据录制步骤生成解锁脚本</string>
+    <string name="unlock_cleared">已清空解锁脚本</string>
+    <string name="unlock_editor_title">解锁脚本编辑</string>
+    <string name="timer_list_title">定时任务</string>
+    <string name="timer_add">添加定时任务</string>
+    <string name="timer_empty">还没有定时任务\n点击“添加定时任务”设置触发时间，到点后自动检测锁屏并执行脚本</string>
+    <string name="timer_pick_time">选择触发时间</string>
+    <string name="timer_repeat_title">重复方式</string>
+    <string name="timer_repeat_once">仅一次</string>
+    <string name="timer_repeat_daily">每天</string>
+    <string name="timer_repeat_workday">工作日</string>
+    <string name="timer_next">下次：%1$s</string>
+    <string name="timer_disabled">已停用</string>
+    <string name="timer_delete">删除</string>
+    <string name="timer_added">定时任务已添加</string>
+    <string name="timer_deleted">定时任务已删除</string>
+    <string name="timer_need_exact_alarm">未获得精确闹钟权限，定时可能有误差，请在设置中允许</string>
+    <string name="timer_skip_busy">正在运行或录制，已跳过本次定时任务</string>
+    <string name="timer_started">定时任务开始执行</string>
+    <string name="timer_unlock_started">设备已锁屏，正在执行解锁脚本</string>
+    <string name="timer_unlock_empty">未设置解锁脚本，锁屏状态下无法自动解锁</string>
+    <string name="timer_wake_failed">点亮屏幕失败</string>
+    <string name="unlock_test_run">测试运行解锁脚本</string>
+    <string name="unlock_test_empty">解锁脚本为空，请先录制或编辑解锁脚本</string>
+    <string name="art_open_failed">打开脚本文件失败：%1$s</string>
+
+    <!-- 说明页 -->
+    <string name="menu_code_help">代码说明</string>
+    <string name="menu_action_names">中文操作名</string>
+    <string name="help_code_title">代码说明</string>
+    <string name="help_names_title">中文操作名</string>
+    <string name="help_code_intro">脚本由一条条行为语句组成，按从上到下顺序执行。坐标单位是屏幕像素，原点在屏幕左上角。数字参数都可以写成 random(底数, 偏移量)，表示在该范围内随机取值。点击与滑动的坐标会自动限制在屏幕内，无需写入屏幕尺寸。下列函数与语句可直接写进脚本，也对应录制时产生的操作。</string>
+    <string name="help_names_intro">每个行为的中文名称与代码写法对照，一句话说明它的作用。点“代码说明”可查看每个参数的详细含义。</string>
+    <string name="help_example">示例</string>
+
+    <!-- 示例脚本 -->
+    <string name="sample_script">// 点击屏幕坐标 (x, y)
+click(540.0, 1200.0);
+// 点击时 x 在 200~202 内随机
+click(random(200, 3), 1200.0);
+// 等待 1000ms
+waitTime(1000);
+// 循环 3 次：返回并稍作等待
+for (int i = 0; i &lt; 3; i++) {
+    back();
+    waitTime(500);
+}
+// 条件执行：区域文字满足时执行内部步骤
+// if (hasText(&quot;关键字&quot;, getText(0.0, 0.0, 1080.0, 400.0), MATCH_EXACT)) {
+//     click(540.0, 800.0);
+// }
+</string>
+
+    <!-- 多脚本库管理 -->
+    <string name="current_script_title">当前脚本：%1$s</string>
+    <string name="action_edit_current">编辑当前脚本</string>
+    <string name="action_record_new">录制为新脚本</string>
+    <string name="action_new">新建</string>
+    <string name="action_more">操作</string>
+    <string name="current_tag">当前</string>
+    <string name="script_list_count">脚本库（%1$d 个）</string>
+    <string name="script_list_empty">暂无脚本，点击右上角「新建」或「导入」</string>
+    <string name="script_item_meta">%1$d 行 · %2$s</string>
+    <string name="script_editor_named">编辑脚本：%1$s</string>
+    <string name="new_script_title">新建脚本</string>
+    <string name="rename_script_title">重命名脚本</string>
+    <string name="script_name_hint">脚本名称（无需 .art 后缀）</string>
+    <string name="default_script_name">新脚本</string>
+    <string name="copy_suffix">_副本</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="script_name_invalid">名称不能为空，且不能使用保留名 unlock_script</string>
+    <string name="script_name_exists">同名脚本已存在，请换一个名称</string>
+    <string name="script_created">已新建脚本：%1$s</string>
+    <string name="script_renamed">已重命名为：%1$s</string>
+    <string name="script_copied">已复制为：%1$s</string>
+    <string name="script_deleted">已删除：%1$s</string>
+    <string name="script_delete_title">删除脚本</string>
+    <string name="script_delete_confirm">确定删除脚本「%1$s」吗？此操作不可恢复。</string>
+    <string name="script_delete_with_timers">确定删除脚本「%1$s」吗？有 %2$d 个定时任务使用它，删除后这些任务将改为跟随当前脚本。</string>
+    <string name="script_menu_rename">重命名</string>
+    <string name="script_menu_copy">复制副本</string>
+    <string name="script_menu_export">导出 .art 文件</string>
+    <string name="script_menu_record">录制到此脚本</string>
+    <string name="script_menu_delete">删除</string>
+    <string name="script_record_overwrite_title">覆盖当前脚本</string>
+    <string name="script_record_overwrite_msg">当前脚本「%1$s」已有 %2$d 行内容，录制完成后会覆盖它。如需保留原内容，请改用「录制为新脚本」。</string>
+    <string name="script_export_failed">导出失败：%1$s</string>
+    <string name="script_imported">已导入为脚本：%1$s</string>
+    <string name="tip_import_read_failed">读取导入文件失败：%1$s</string>
+
+    <!-- 定时任务指定脚本与编辑 -->
+    <string name="timer_script_label">脚本：%1$s</string>
+    <string name="timer_script_follow">跟随当前（%1$s）</string>
+    <string name="timer_script_missing">定时任务指定的脚本「%1$s」已不存在，改为执行当前脚本</string>
+    <string name="timer_script_picker_title">定时任务运行哪个脚本？</string>
+    <string name="timer_script_missing_item">%1$s（脚本已不存在）</string>
+    <string name="timer_opt_time">时间：%1$s</string>
+    <string name="timer_opt_repeat">重复：%1$s</string>
+    <string name="timer_opt_script">运行脚本：%1$s</string>
+    <string name="timer_opt_done">完成</string>
+    <string name="timer_edit_title">编辑定时任务</string>
+    <string name="timer_updated">已更新定时任务</string>
+</resources>
